@@ -1,0 +1,5 @@
+seaborn
+django
+pandas
+numpy
+matplotlib
